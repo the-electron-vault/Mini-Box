@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "picoUPS-120-ATV")(type "Database")(uri "${KIPRJMOD}/LIB/picoUPS-120-ATV.kicad_dbl")(options "")(descr ""))
+  (lib (name "picoUPS-120-ATV_Symbols")(type "KiCad")(uri "${KIPRJMOD}/LIB/picoUPS-120-ATV_Symbols.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,272 @@
+(footprint "FCB-26"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Prolec FCB-26")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "41d78466-b78f-4259-a93b-b5098dbbea74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FCB-26"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "c8b0a43f-eb80-49fa-9f77-e02d4b03d7c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7068a39b-246d-4132-b816-911630de3c5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b6170b4-d112-4f23-a2a0-d1c6eac1e98e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "025a5ab3-64de-45c0-950a-1057000b1307")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -7.4 -2.4)
+		(end 7.4 -2.4)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7eed7c3e-1d4d-4578-a7c5-672730847525")
+	)
+	(fp_line
+		(start -7.4 2.4)
+		(end -7.4 -2.4)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd4d20f5-a43b-48f4-b39c-30ce6487886b")
+	)
+	(fp_line
+		(start -7.4 2.4)
+		(end 7.4 2.4)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c7d2e63e-e33e-4851-9342-344cd43e6f6d")
+	)
+	(fp_line
+		(start 7.4 2.4)
+		(end 7.4 -2.4)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bf6d797c-4eed-4c83-890a-a3b0c043270d")
+	)
+	(fp_line
+		(start -7.9 2.9)
+		(end -7.9 -2.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "158b6882-fec0-40c1-b604-3c00d4ad6d16")
+	)
+	(fp_line
+		(start -0.5 0)
+		(end 0.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b0fd3fbe-1cfc-4049-ad42-3a10626cc876")
+	)
+	(fp_line
+		(start 0 -0.5)
+		(end 0 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c1698195-7a55-4d8f-ad52-df9ed4bab5f4")
+	)
+	(fp_line
+		(start 7.9 -2.9)
+		(end -7.9 -2.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aaa44bc2-8dc9-4ca2-8eaf-9ecf8ad2bf5c")
+	)
+	(fp_line
+		(start 7.9 2.9)
+		(end -7.9 2.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2fa6df77-5e94-466a-932e-511111b84cbc")
+	)
+	(fp_line
+		(start 7.9 2.9)
+		(end 7.9 -2.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "50ee8b62-521c-4aff-9e91-312916c11a4d")
+	)
+	(fp_line
+		(start -7.4 -2.4)
+		(end 7.4 -2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ae52fb16-a9d9-4f19-aaf6-36ab103e8665")
+	)
+	(fp_line
+		(start -7.4 2.4)
+		(end -7.4 -2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7d72254d-2dc4-4edf-a692-9f1eeaf2c238")
+	)
+	(fp_line
+		(start -7.4 2.4)
+		(end 7.4 2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "83c9ee46-6c8b-4d00-97c1-2c1338c8ba5c")
+	)
+	(fp_line
+		(start 7.4 2.4)
+		(end 7.4 -2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "93e40e70-2654-4827-98f8-613f85b8f9ce")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3061a90f-a481-4c92-b184-11e8cdb5c40e")
+		(effects
+			(font
+				(size 0.26 0.26)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -5.85 0)
+		(size 2.8 2.8)
+		(drill 1.8)
+		(property pad_prop_testpoint)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_paste_margin_ratio -0.05)
+		(thermal_bridge_angle 0)
+		(uuid "a630b5ef-7293-4da5-a7e8-6347217d428f")
+	)
+	(pad "1" thru_hole circle
+		(at -2.15 0)
+		(size 2.8 2.8)
+		(drill 1.8)
+		(property pad_prop_testpoint)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_paste_margin_ratio -0.05)
+		(thermal_bridge_angle 0)
+		(uuid "71bd5113-61af-4f98-a937-b89111941731")
+	)
+	(pad "2" thru_hole circle
+		(at 2.15 0)
+		(size 2.8 2.8)
+		(drill 1.8)
+		(property pad_prop_testpoint)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_paste_margin_ratio -0.05)
+		(thermal_bridge_angle 0)
+		(uuid "94e14c27-704c-47f4-94de-56ee1b6d4af0")
+	)
+	(pad "2" thru_hole circle
+		(at 5.85 0)
+		(size 2.8 2.8)
+		(drill 1.8)
+		(property pad_prop_testpoint)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_paste_margin_ratio -0.05)
+		(thermal_bridge_angle 0)
+		(uuid "2b6c3ae9-7c77-4a28-a190-1c0c86aab980")
+	)
+	(model "${KIPRJMOD}/LIB/MODEL/Prolec FCB-26.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
